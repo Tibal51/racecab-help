@@ -5,6 +5,7 @@ edit_uri: edit/main/docs/
 site_url: https://tibal51.github.io/racecab-help/
 theme:
   name: material
+  custom_dir: overrides
   language: fr
   palette:
     - scheme: default

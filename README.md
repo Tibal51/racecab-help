@@ -13,3 +13,7 @@ Chaque push sur `main` republie le site automatiquement.
 pip install mkdocs-material mkdocs-static-i18n
 mkdocs serve
 ```
+
+## Avant le lancement
+
+Le site est pour l'instant exclu des moteurs de recherche (balise `noindex` dans `overrides/main.html`). Au lancement, supprime le bloc `extrahead` de ce fichier.
