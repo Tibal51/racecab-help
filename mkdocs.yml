@@ -22,6 +22,7 @@ theme:
   features:
     - navigation.tabs
     - navigation.sections
+    - navigation.indexes
     - navigation.top
     - search.suggest
     - search.highlight
@@ -47,7 +48,14 @@ plugins:
             Accueil: Home
             Démarrage: Getting started
             Premiers pas: First steps
-            Vue d'ensemble: Overview
+            Trouver ma borne: Find my cabinet
+            Bornes: Cabinets
+            Autre borne: Other cabinet
+            Écrans: Screens
+            Écran LCD: LCD screen
+            Borne d'origine: Original cabinet
+            Borne déjà bricolée: Already modified cabinet
+            Retour de force: Force feedback
             Dépannage: Troubleshooting
 markdown_extensions:
   - admonition
@@ -64,11 +72,28 @@ markdown_extensions:
       permalink: true
 nav:
   - Accueil: index.md
+  - Trouver ma borne: wizard.md
   - Démarrage:
       - Installation: getting-started/installation.md
       - Premiers pas: getting-started/first-steps.md
-  - Guides:
-      - Vue d'ensemble: guides/index.md
+  - Bornes:
+      - cabinets/index.md
+      - Sega Model 2 / Model 3: cabinets/sega-model-2-3.md
+      - Sega Naomi / Chihiro: cabinets/sega-naomi-chihiro.md
+      - Sega Lindbergh / RingEdge: cabinets/sega-lindbergh-ringedge.md
+      - Namco: cabinets/namco.md
+      - Midway / Atari: cabinets/midway-atari.md
+      - Autre borne: cabinets/other.md
+  - Écrans:
+      - screens/index.md
+      - CRT 15 kHz: screens/crt-15khz.md
+      - CRT 24 kHz: screens/crt-24khz.md
+      - CRT 31 kHz: screens/crt-31khz.md
+      - Écran LCD: screens/lcd.md
+  - Conversion PC:
+      - Borne d'origine: conversion/original.md
+      - Borne déjà bricolée: conversion/modified.md
+      - Retour de force: conversion/force-feedback.md
   - FAQ: faq.md
   - Dépannage: troubleshooting.md
   - Contact: contact.md
