@@ -50,7 +50,7 @@ plugins:
             Premiers pas: First steps
             Trouver ma borne: Find my cabinet
             Bornes: Cabinets
-            Autre borne: Other cabinet
+            Autre constructeur: Other manufacturer
             Écrans: Screens
             Écran LCD: LCD screen
             Borne d'origine: Original cabinet
@@ -78,12 +78,10 @@ nav:
       - Premiers pas: getting-started/first-steps.md
   - Bornes:
       - cabinets/index.md
-      - Sega Model 2 / Model 3: cabinets/sega-model-2-3.md
-      - Sega Naomi / Chihiro: cabinets/sega-naomi-chihiro.md
-      - Sega Lindbergh / RingEdge: cabinets/sega-lindbergh-ringedge.md
+      - Sega: cabinets/sega.md
       - Namco: cabinets/namco.md
-      - Midway / Atari: cabinets/midway-atari.md
-      - Autre borne: cabinets/other.md
+      - Raw Thrills: cabinets/raw-thrills.md
+      - Autre constructeur: cabinets/other.md
   - Écrans:
       - screens/index.md
       - CRT 15 kHz: screens/crt-15khz.md

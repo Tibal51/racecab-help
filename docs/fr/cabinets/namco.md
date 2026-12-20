@@ -1,12 +1,44 @@
 # Namco
 
-Ridge Racer, Rave Racer, Ace Driver, Wangan Midnight Maximum Tune…
+Les bornes de course Namco.
 
-## Points clés
+!!! info "Écran d'origine"
+    La fréquence de l'écran d'origine dépend de la génération de la borne. Vérifie-la avant de brancher un PC, voir [Écrans](../screens/index.md).
 
-- **Écran** : dépend de la génération de la borne. Vérifie la fréquence avant de brancher le PC, voir [Écrans](../screens/index.md).
-- **Émulation** : les anciens systèmes Namco (System 22 notamment) sont émulés par MAME.
-- **Retour de force** : voir [Retour de force](../conversion/force-feedback.md).
+## Années 80 {#classic}
+
+- Pole Position
+- Pole Position II
+- Final Lap
+
+Émulation : MAME.
+
+## System 22 / Super System 22 {#system-22}
+
+- Ridge Racer
+- Ridge Racer 2
+- Ace Driver
+- Rave Racer
+- Dirt Dash
+
+Émulation : MAME.
+
+## Wangan Midnight Maximum Tune {#wmmt}
+
+- Wangan Midnight Maximum Tune (1 et 2)
+- Wangan Midnight Maximum Tune 3 / 3DX
+- Wangan Midnight Maximum Tune 4 et suivants
+
+## Mario Kart Arcade GP {#mario-kart}
+
+- Mario Kart Arcade GP
+- Mario Kart Arcade GP 2
+- Mario Kart Arcade GP DX
+- Mario Kart Arcade GP VR
+
+## Retour de force
+
+Voir [Retour de force](../conversion/force-feedback.md).
 
 !!! note "À compléter"
-    Détails par jeu.
+    Câblage, émulation, réglages et retour de force pour ces bornes.

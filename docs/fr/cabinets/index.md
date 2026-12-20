@@ -1,12 +1,10 @@
 # Bornes
 
-Choisis la famille de ta borne. Si tu ne sais pas laquelle c'est, regarde la plaque signalétique à l'arrière de la borne ou la carte mère du jeu à l'intérieur.
+Choisis le constructeur de ta borne. Son nom figure en général sur le fronton ou sur la plaque à l'arrière.
 
-| Famille | Exemples de jeux |
+| Constructeur | Exemples |
 |---|---|
-| [Sega Model 2 / Model 3](sega-model-2-3.md) | Daytona USA, Sega Rally, Indy 500, Scud Race, Daytona USA 2, Sega Rally 2 |
-| [Sega Naomi / Chihiro](sega-naomi-chihiro.md) | Crazy Taxi, F355 Challenge, Initial D 1 à 3, OutRun 2 |
-| [Sega Lindbergh / RingEdge](sega-lindbergh-ringedge.md) | OutRun 2 SP SDX, Initial D 4 et suivants, Sega Race TV |
-| [Namco](namco.md) | Ridge Racer, Rave Racer, Wangan Midnight Maximum Tune |
-| [Midway / Atari](midway-atari.md) | Cruis'n USA, Cruis'n World, San Francisco Rush, Hydro Thunder |
-| [Autre borne](other.md) | Toute autre borne de course |
+| [Sega](sega.md) | Virtua Racing, Daytona USA, Scud Race, Crazy Taxi… |
+| [Namco](namco.md) | Pole Position, Ridge Racer, Wangan Midnight Maximum Tune (1 et 2), Mario Kart Arcade GP… |
+| [Raw Thrills](raw-thrills.md) | The Fast and the Furious, H2Overdrive… |
+| [Autre constructeur](other.md) | Toute autre borne de course |
