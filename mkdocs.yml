@@ -1,6 +1,8 @@
 site_name: Aide Racecab
 site_description: Centre d'aide et wiki de Racecab
-# site_url: https://tibal51.github.io/racecab-help/
+repo_url: https://github.com/Tibal51/racecab-help
+edit_uri: edit/main/docs/
+site_url: https://tibal51.github.io/racecab-help/
 theme:
   name: material
   language: fr
