@@ -17,11 +17,11 @@ Il gère aussi :
 
 | Borne | Méthode |
 |---|---|
-| Sega Model 1 et 2 (Daytona USA, Sega Rally) | carte PWM2M2 |
+| Sega Model 1 et 2 (Daytona USA, Sega Rally) | Arduino, mode PWM |
 | Drive boards Model 2/3 de type Indy 500 (Touring Car, Le Mans 24, Super GT…) | Arduino Mega2560, bus parallèle |
 | Model 3 avec EPROM Sega Rally 2 (Scud Race, Daytona USA 2, Sega Rally 2, ECA, Dirt Devils, F355…) | Arduino Mega2560, bus parallèle. Meilleur contrôle du couple |
-| Naomi, Lindbergh, RingEdge, RingWide (Initial D, OutRun 2…) | liaison série directe (mode RS_SEGA) avec un adaptateur USB vers RS232/RS422, ou carte FFB Converter d'Aganyte |
-| Moteurs Happ ou à courant continu (Midway, Sega Rally 3, GRID, Cruis'n…) | L6204, BTS7960 ou carte PWM2HAPP |
+| Naomi, Lindbergh, RingEdge, RingWide (Initial D, OutRun 2…) | liaison série directe (mode RS_SEGA) avec un adaptateur USB vers RS232/RS422 |
+| Moteurs Happ ou à courant continu (Midway, Sega Rally 3, GRID, Cruis'n…) | pont en H L6204 ou BTS7960 |
 
 ## Deux modes de jeu
 

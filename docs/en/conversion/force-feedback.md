@@ -17,11 +17,11 @@ It also handles:
 
 | Cabinet | Method |
 |---|---|
-| Sega Model 1 and 2 (Daytona USA, Sega Rally) | PWM2M2 board |
+| Sega Model 1 and 2 (Daytona USA, Sega Rally) | Arduino, PWM mode |
 | Indy 500 style Model 2/3 drive boards (Touring Car, Le Mans 24, Super GT…) | Arduino Mega2560, parallel bus |
 | Model 3 with Sega Rally 2 EPROM (Scud Race, Daytona USA 2, Sega Rally 2, ECA, Dirt Devils, F355…) | Arduino Mega2560, parallel bus. Best torque control |
-| Naomi, Lindbergh, RingEdge, RingWide (Initial D, OutRun 2…) | direct serial link (RS_SEGA mode) with a USB to RS232/RS422 adapter, or Aganyte's FFB Converter board |
-| Happ or DC motors (Midway, Sega Rally 3, GRID, Cruis'n…) | L6204, BTS7960 or PWM2HAPP board |
+| Naomi, Lindbergh, RingEdge, RingWide (Initial D, OutRun 2…) | direct serial link (RS_SEGA mode) with a USB to RS232/RS422 adapter |
+| Happ or DC motors (Midway, Sega Rally 3, GRID, Cruis'n…) | L6204 or BTS7960 H-bridge |
 
 ## Two play modes
 
