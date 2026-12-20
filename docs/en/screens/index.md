@@ -17,9 +17,9 @@ The screen type decides how to connect the PC. **The wrong signal can damage an 
 
 ## VideoAmp {#videoamp}
 
-njz3's **VideoAmp** (assembled on demand by Bandicoot and njz3) sits between the PC and the CRT. It amplifies and protects the signal, filters sync and handles 15, 24 and 31 kHz.
+The **VideoAmp**, developed by njz3 and Bandicoot, sits between the PC and the CRT. It amplifies and protects the signal and filters sync.
 
-It emulates a monitor's EDID: the PC only offers the resolutions you loaded into it (up to 20, generated with vmmaker or Custom Resolution Utility). A 31 kHz-only monitor is protected this way, and you no longer need CRT Emudriver, with any graphics card.
+It emulates a monitor's EDID: it makes the PC output **any resolution and frequency**, including 15, 24 and 31 kHz. The PC only offers the modes you loaded into it (generated for example with vmmaker or Custom Resolution Utility), so the screen is protected. No need for CRT Emudriver anymore, with any graphics card.
 
 - You need a full VGA cable (EDID goes through the cable). From an HDMI, DVI or DisplayPort output, the adapter must pass EDID through.
 - 2560 × 240 at 60 Hz suits most 15 kHz games.

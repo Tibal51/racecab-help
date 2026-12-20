@@ -7,7 +7,7 @@
 
 ## Ce qu'il faut
 
-- Une **[VideoAmp](index.md#videoamp)**, qui limite le PC aux modes 15 kHz que tu choisis, ou un pilote qui sort du 15 kHz : **CRT Emudriver** (Windows, cartes AMD Radeon compatibles) ou **Switchres / GroovyMAME**.
+- Une **[VideoAmp](index.md#videoamp)**, qui fait sortir au PC les modes 15 kHz que tu choisis, ou un pilote qui sort du 15 kHz : **CRT Emudriver** (Windows, cartes AMD Radeon compatibles) ou **Switchres / GroovyMAME**.
 - **[SuperResScaler](https://github.com/njz3/superres_scaler)** pour remplir l'écran avec les jeux PC en super résolution (1920 × 240, 2560 × 240).
 - Un câble VGA vers le connecteur de l'écran, avec synchronisation composite si l'écran l'exige (combineur de synchro, ou interface type J-PAC).
 

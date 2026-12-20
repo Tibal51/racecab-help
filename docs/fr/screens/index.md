@@ -17,9 +17,9 @@ Le type d'écran décide de la façon de brancher le PC. **Un mauvais signal peu
 
 ## VideoAmp {#videoamp}
 
-La **VideoAmp** de njz3 (assemblée à la demande par Bandicoot et njz3) se place entre le PC et le CRT. Elle amplifie et protège le signal, filtre la synchro et accepte le 15, 24 et 31 kHz.
+La **VideoAmp**, développée par njz3 et Bandicoot, se place entre le PC et le CRT. Elle amplifie et protège le signal et filtre la synchro.
 
-Elle émule l'EDID d'un moniteur : le PC ne propose que les résolutions que tu y as chargées (jusqu'à 20, générées avec vmmaker ou Custom Resolution Utility). Un écran 31 kHz seul est ainsi protégé, et il n'y a plus besoin de CRT Emudriver, avec n'importe quelle carte graphique.
+Elle émule l'EDID d'un moniteur : elle fait afficher au PC **n'importe quelle résolution et fréquence**, y compris 15, 24 et 31 kHz. Le PC ne propose que les modes que tu y as chargés (générés par exemple avec vmmaker ou Custom Resolution Utility), donc l'écran est protégé. Plus besoin de CRT Emudriver, avec n'importe quelle carte graphique.
 
 - Il faut un câble VGA complet (l'EDID passe par le câble). Depuis une sortie HDMI, DVI ou DisplayPort, l'adaptateur doit laisser passer l'EDID.
 - Le 2560 × 240 à 60 Hz convient à la plupart des jeux en 15 kHz.
