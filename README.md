@@ -4,12 +4,12 @@ Site d'aide et wiki de Racecab, construit avec [MkDocs Material](https://squidfu
 
 ## Modifier le contenu
 
-Les pages sont des fichiers Markdown dans `docs/`. Le menu se règle dans `mkdocs.yml` (section `nav`).
+Les pages sont des fichiers Markdown dans `docs/fr/` (français) et `docs/en/` (anglais). Le menu se règle dans `mkdocs.yml` (section `nav`).
 Chaque push sur `main` republie le site automatiquement.
 
 ## Aperçu en local
 
 ```bash
-pip install mkdocs-material
+pip install mkdocs-material mkdocs-static-i18n
 mkdocs serve
 ```

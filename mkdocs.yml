@@ -20,18 +20,35 @@ theme:
         icon: material/weather-sunny
         name: Passer en mode clair
   features:
-    - navigation.instant
     - navigation.tabs
     - navigation.sections
     - navigation.top
     - search.suggest
     - search.highlight
     - content.code.copy
+    - content.action.edit
   icon:
     logo: material/car-sports
 plugins:
-  - search:
-      lang: fr
+  - search
+  - i18n:
+      docs_structure: folder
+      languages:
+        - locale: fr
+          default: true
+          name: Français
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_name: Racecab Help
+          site_description: Racecab help center and wiki
+          nav_translations:
+            Accueil: Home
+            Démarrage: Getting started
+            Premiers pas: First steps
+            Vue d'ensemble: Overview
+            Dépannage: Troubleshooting
 markdown_extensions:
   - admonition
   - pymdownx.details
@@ -48,10 +65,10 @@ markdown_extensions:
 nav:
   - Accueil: index.md
   - Démarrage:
-      - Installation: demarrage/installation.md
-      - Premiers pas: demarrage/premiers-pas.md
+      - Installation: getting-started/installation.md
+      - Premiers pas: getting-started/first-steps.md
   - Guides:
       - Vue d'ensemble: guides/index.md
   - FAQ: faq.md
-  - Dépannage: depannage.md
+  - Dépannage: troubleshooting.md
   - Contact: contact.md

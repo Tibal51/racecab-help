@@ -4,7 +4,7 @@ Retrouve ici tout ce qu'il faut pour installer, utiliser et dépanner Racecab.
 
 <div class="grid cards" markdown>
 
-- :material-rocket-launch: **[Démarrage](demarrage/installation.md)**
+- :material-rocket-launch: **[Démarrage](getting-started/installation.md)**
   Installer Racecab et faire tes premiers pas.
 
 - :material-book-open-variant: **[Guides](guides/index.md)**
@@ -13,7 +13,7 @@ Retrouve ici tout ce qu'il faut pour installer, utiliser et dépanner Racecab.
 - :material-frequently-asked-questions: **[FAQ](faq.md)**
   Les réponses aux questions les plus fréquentes.
 
-- :material-wrench: **[Dépannage](depannage.md)**
+- :material-wrench: **[Dépannage](troubleshooting.md)**
   Résoudre les problèmes courants.
 
 </div>
