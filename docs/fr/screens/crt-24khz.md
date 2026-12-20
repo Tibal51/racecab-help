@@ -7,7 +7,8 @@
 
 ## Ce qu'il faut
 
-- **CRT Emudriver** ou **Switchres** pour créer des modes vidéo à 24 kHz.
+- Une **[VideoAmp](index.md#videoamp)** avec des modes 24 kHz chargés dans son EDID, ou **CRT Emudriver** / **Switchres** pour créer des modes vidéo à 24 kHz.
+- Pour une borne Sega, le [Mega Adapter](../conversion/mega-adapters.md) propose un convertisseur RGBHV vers RGBS en option.
 - Un câblage adapté au connecteur de l'écran (synchronisation composite si nécessaire).
 
 !!! note "À compléter"

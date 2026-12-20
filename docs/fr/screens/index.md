@@ -14,3 +14,13 @@ Le type d'écran décide de la façon de brancher le PC. **Un mauvais signal peu
 
 !!! tip "Comment savoir ?"
     La fréquence est souvent écrite sur l'étiquette du châssis de l'écran. Un écran multifréquence (« tri-sync ») accepte 15, 24 et 31 kHz.
+
+## VideoAmp {#videoamp}
+
+La **VideoAmp** de njz3 (assemblée à la demande par Bandicoot et njz3) se place entre le PC et le CRT. Elle amplifie et protège le signal, filtre la synchro et accepte le 15, 24 et 31 kHz.
+
+Elle émule l'EDID d'un moniteur : le PC ne propose que les résolutions que tu y as chargées (jusqu'à 20, générées avec vmmaker ou Custom Resolution Utility). Un écran 31 kHz seul est ainsi protégé, et il n'y a plus besoin de CRT Emudriver, avec n'importe quelle carte graphique.
+
+- Il faut un câble VGA complet (l'EDID passe par le câble). Depuis une sortie HDMI, DVI ou DisplayPort, l'adaptateur doit laisser passer l'EDID.
+- Le 2560 × 240 à 60 Hz convient à la plupart des jeux en 15 kHz.
+- [Sujet VideoAmp sur Arcade-Projects](https://arcade-projects.com/threads/vga-video-amplifier-board-for-arcade-monitor-with-sync-filter.24936/) (anglais).

@@ -27,7 +27,11 @@ Emulation: MAME.
 
 - Wangan Midnight Maximum Tune (1 and 2)
 - Wangan Midnight Maximum Tune 3 / 3DX
-- Wangan Midnight Maximum Tune 4 and later
+- Wangan Midnight Maximum Tune 4
+- Wangan Midnight Maximum Tune 5 / 5 DX+
+- Wangan Midnight Maximum Tune 6
+
+Wangan Midnight Maximum Tune 5 and 6 (Namco System ES3): windowsloader.
 
 ## Mario Kart Arcade GP {#mario-kart}
 
@@ -36,9 +40,11 @@ Emulation: MAME.
 - Mario Kart Arcade GP DX
 - Mario Kart Arcade GP VR
 
+Mario Kart Arcade GP DX: windowsloader.
+
 ## Force feedback
 
-See [Force feedback](../conversion/force-feedback.md).
+See [Force feedback](../conversion/force-feedback.md) and [Software](../software.md).
 
 !!! note "To do"
     Wiring, emulation, settings and force feedback for these cabinets.

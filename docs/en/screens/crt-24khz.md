@@ -7,7 +7,8 @@ Medium resolution screen, used in particular by Sega Model 2 and Model 3 cabinet
 
 ## What you need
 
-- **CRT Emudriver** or **Switchres** to create 24 kHz video modes.
+- A **[VideoAmp](index.md#videoamp)** with 24 kHz modes loaded into its EDID, or **CRT Emudriver** / **Switchres** to create 24 kHz video modes.
+- For a Sega cabinet, the [Mega Adapter](../conversion/mega-adapters.md) offers an optional RGBHV to RGBS converter.
 - Wiring suited to the monitor's connector (composite sync if needed).
 
 !!! note "To do"

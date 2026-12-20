@@ -6,9 +6,12 @@ Your cabinet still has its original hardware (game board, wiring, screen). The g
 
 1. **Take stock**: game board, I/O board, drive board, screen, power supply.
 2. **Keep what's there**: unplug without cutting wires, so you can go back.
-3. **Choose the interface**: a USB interface for the controls (wheel, pedals, buttons), or a JVS to USB adapter if the cabinet uses JVS.
+3. **Choose the interface**: on a Sega cabinet, a [Mega Adapter](mega-adapters.md) plugs in place of the board cage without touching the wiring. Otherwise, an Arduino board with [BackForceFeeder](force-feedback.md), or a board such as Aganyte's FFB PRO on JVS cabinets.
 4. **Connect the screen** according to its type, see [Screens](../screens/index.md).
-5. **Install the PC** and the emulators suited to your cabinet.
+5. **Install the PC** and the [software](../software.md) suited to your cabinet. A CPU with at least 4 cores is recommended for force feedback.
+
+!!! tip "Keep the cabinet reversible"
+    Mount the PC on a removable board and don't cut any wire: you can put the original hardware back if needed.
 
 !!! note "To do"
     Recommended hardware list.

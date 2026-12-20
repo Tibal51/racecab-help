@@ -56,6 +56,7 @@ plugins:
             Borne d'origine: Original cabinet
             Borne déjà bricolée: Already modified cabinet
             Retour de force: Force feedback
+            Logiciels: Software
             Dépannage: Troubleshooting
 markdown_extensions:
   - admonition
@@ -91,7 +92,9 @@ nav:
   - Conversion PC:
       - Borne d'origine: conversion/original.md
       - Borne déjà bricolée: conversion/modified.md
+      - Mega Adapters: conversion/mega-adapters.md
       - Retour de force: conversion/force-feedback.md
+  - Logiciels: software.md
   - FAQ: faq.md
   - Dépannage: troubleshooting.md
   - Contact: contact.md

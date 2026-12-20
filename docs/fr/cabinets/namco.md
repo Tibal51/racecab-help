@@ -27,7 +27,11 @@ Les bornes de course Namco.
 
 - Wangan Midnight Maximum Tune (1 et 2)
 - Wangan Midnight Maximum Tune 3 / 3DX
-- Wangan Midnight Maximum Tune 4 et suivants
+- Wangan Midnight Maximum Tune 4
+- Wangan Midnight Maximum Tune 5 / 5 DX+
+- Wangan Midnight Maximum Tune 6
+
+Wangan Midnight Maximum Tune 5 et 6 (Namco System ES3) : windowsloader.
 
 ## Mario Kart Arcade GP {#mario-kart}
 
@@ -36,9 +40,11 @@ Les bornes de course Namco.
 - Mario Kart Arcade GP DX
 - Mario Kart Arcade GP VR
 
+Mario Kart Arcade GP DX : windowsloader.
+
 ## Retour de force
 
-Voir [Retour de force](../conversion/force-feedback.md).
+Voir [Retour de force](../conversion/force-feedback.md) et [Logiciels](../software.md).
 
 !!! note "À compléter"
     Câblage, émulation, réglages et retour de force pour ces bornes.
