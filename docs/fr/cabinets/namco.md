@@ -3,9 +3,11 @@
 Les bornes de course Namco.
 
 !!! info "Écran d'origine"
-    La fréquence de l'écran d'origine dépend de la génération de la borne. Vérifie-la avant de brancher un PC, voir [Écrans](../screens/index.md).
+    L'écran d'origine est indiqué pour chaque génération quand il est connu. Sinon, vérifie sa fréquence avant de brancher un PC, voir [Écrans](../screens/index.md).
 
 ## Années 80 {#classic}
+
+**Écran d'origine** : [CRT 15 kHz](../screens/crt-15khz.md)
 
 - Pole Position
 - Pole Position II
@@ -14,6 +16,8 @@ Les bornes de course Namco.
 Émulation : MAME.
 
 ## System 22 / Super System 22 {#system-22}
+
+**Écran d'origine** : [CRT 15 kHz](../screens/crt-15khz.md)
 
 - Ridge Racer
 - Ridge Racer 2

@@ -3,9 +3,11 @@
 Les bornes de course Raw Thrills.
 
 !!! info "Matériel"
-    Les bornes Raw Thrills fonctionnent déjà sur du matériel de type PC.
+    Les bornes Raw Thrills fonctionnent déjà sur du matériel de type PC. Les Fast and Furious ont d'origine un CRT 31 kHz, les autres un écran LCD.
 
 ## Fast & Furious {#fast-furious}
+
+**Écran d'origine** : [CRT 31 kHz](../screens/crt-31khz.md)
 
 - The Fast and the Furious
 - The Fast and the Furious Drift
@@ -17,6 +19,8 @@ Les bornes de course Raw Thrills.
 windowsloader fait tourner ces jeux sur PC.
 
 ## Autres jeux de course {#others}
+
+**Écran d'origine** : [LCD](../screens/lcd.md)
 
 - H2Overdrive
 - Nicktoons Nitro

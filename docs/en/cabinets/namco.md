@@ -3,9 +3,11 @@
 Namco racing cabinets.
 
 !!! info "Original screen"
-    The original screen frequency depends on the cabinet's generation. Check it before connecting a PC, see [Screens](../screens/index.md).
+    The original screen is given for each generation when known. Otherwise, check its frequency before connecting a PC, see [Screens](../screens/index.md).
 
 ## 1980s {#classic}
+
+**Original screen**: [CRT 15 kHz](../screens/crt-15khz.md)
 
 - Pole Position
 - Pole Position II
@@ -14,6 +16,8 @@ Namco racing cabinets.
 Emulation: MAME.
 
 ## System 22 / Super System 22 {#system-22}
+
+**Original screen**: [CRT 15 kHz](../screens/crt-15khz.md)
 
 - Ridge Racer
 - Ridge Racer 2

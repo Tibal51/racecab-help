@@ -10,11 +10,15 @@ Les bornes de course Sega, du Model 1 aux systèmes PC récents.
 
 ## Model 1 {#model-1}
 
+**Écran d'origine** : [CRT 24 kHz](../screens/crt-24khz.md)
+
 - Virtua Racing — Mega Adapter **M1**
 
 Émulation : MAME.
 
 ## Model 2 {#model-2}
+
+**Écran d'origine** : [CRT 24 kHz](../screens/crt-24khz.md)
 
 - Daytona USA — Mega Adapter **M2**
 - Sega Rally Championship — Mega Adapter **M2A**
@@ -28,6 +32,8 @@ Les bornes de course Sega, du Model 1 aux systèmes PC récents.
 
 ## Model 3 {#model-3}
 
+**Écran d'origine** : [CRT 24 kHz](../screens/crt-24khz.md)
+
 - Scud Race / Sega Super GT — Mega Adapter **M3**
 - Daytona USA 2 — Mega Adapter **M3**
 - Sega Rally 2 — Mega Adapter **M3**
@@ -39,6 +45,8 @@ Les bornes de course Sega, du Model 1 aux systèmes PC récents.
 Émulation : Supermodel (njz3 en maintient un fork).
 
 ## Naomi / Naomi 2 / Hikaru {#naomi}
+
+**Écran d'origine** : [CRT 31 kHz](../screens/crt-31khz.md)
 
 - F355 Challenge (1 et 2) — Mega Adapter **F355**
 - 18 Wheeler — Mega Adapter **F355**
@@ -52,12 +60,16 @@ Les bornes de course Sega, du Model 1 aux systèmes PC récents.
 
 ## Chihiro {#chihiro}
 
+**Écran d'origine** : [CRT 31 kHz](../screens/crt-31khz.md)
+
 - OutRun 2 — Mega Adapter **JVS**
 - OutRun 2 SP — Mega Adapter **JVS**
 
 L'émulation du Chihiro est encore limitée.
 
 ## Lindbergh / Europa-R {#lindbergh}
+
+**Écran d'origine** : [LCD](../screens/lcd.md)
 
 - OutRun 2 SP SDX — Mega Adapter **JVS**
 - Initial D Arcade Stage 4 — Mega Adapter **JVS**
@@ -70,6 +82,8 @@ L'émulation du Chihiro est encore limitée.
 Lindbergh : Linux Loader. Europa-R (Sega Rally 3) : windowsloader.
 
 ## Systèmes récents (RingEdge, RingWide, Nu, ALLS) {#recent}
+
+**Écran d'origine** : [LCD](../screens/lcd.md)
 
 - Initial D Arcade Stage 6 AA
 - Initial D Arcade Stage 7 AAX

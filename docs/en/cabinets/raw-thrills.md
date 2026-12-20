@@ -3,9 +3,11 @@
 Raw Thrills racing cabinets.
 
 !!! info "Hardware"
-    Raw Thrills cabinets already run on PC-type hardware.
+    Raw Thrills cabinets already run on PC-type hardware. The Fast and Furious games originally have a 31 kHz CRT, the others an LCD.
 
 ## Fast & Furious {#fast-furious}
+
+**Original screen**: [CRT 31 kHz](../screens/crt-31khz.md)
 
 - The Fast and the Furious
 - The Fast and the Furious Drift
@@ -17,6 +19,8 @@ Raw Thrills racing cabinets.
 windowsloader runs these games on a PC.
 
 ## Other racing games {#others}
+
+**Original screen**: [LCD](../screens/lcd.md)
 
 - H2Overdrive
 - Nicktoons Nitro
