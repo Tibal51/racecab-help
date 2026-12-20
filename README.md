@@ -16,4 +16,4 @@ mkdocs serve
 
 ## Avant le lancement
 
-Le site est pour l'instant exclu des moteurs de recherche (balise `noindex` dans `overrides/main.html`). Au lancement, supprime le bloc `extrahead` de ce fichier.
+Le site est pour l'instant exclu des moteurs de recherche (balise `noindex` dans `overrides/main.html`). Au lancement, supprime le bloc `extrahead` de ce fichier. Le bandeau « en construction » est le bloc `announce` du même fichier.

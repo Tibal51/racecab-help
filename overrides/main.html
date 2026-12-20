@@ -5,3 +5,12 @@
       À retirer au lancement (supprimer ce bloc ou ce fichier). -#}
   <meta name="robots" content="noindex, nofollow">
 {% endblock %}
+
+{% block announce %}
+  {#- Bandeau d'avertissement : à retirer quand le contenu sera relu. -#}
+  {% if config.theme.language == "en" %}
+    🚧 This site is under construction and written with AI assistance: some information may be wrong.
+  {% else %}
+    🚧 Site en construction, rédigé avec l'aide d'une IA : certaines informations peuvent être fausses.
+  {% endif %}
+{% endblock %}
