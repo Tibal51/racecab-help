@@ -1,5 +1,5 @@
-site_name: Aide Racecab
-site_description: Centre d'aide et wiki de Racecab
+site_name: FAQ Racecab
+site_description: FAQ pour convertir une borne d'arcade de course en borne PC
 repo_url: https://github.com/Tibal51/racecab-help
 edit_uri: edit/main/docs/
 site_url: https://tibal51.github.io/racecab-help/
@@ -21,7 +21,6 @@ theme:
         icon: material/weather-sunny
         name: Passer en mode clair
   features:
-    - navigation.tabs
     - navigation.sections
     - navigation.indexes
     - navigation.top
@@ -43,22 +42,17 @@ plugins:
         - locale: en
           name: English
           build: true
-          site_name: Racecab Help
-          site_description: Racecab help center and wiki
+          site_name: Racecab FAQ
+          site_description: FAQ for turning a racing arcade cabinet into a PC cabinet
           nav_translations:
             Accueil: Home
-            Démarrage: Getting started
-            Premiers pas: First steps
-            Trouver ma borne: Find my cabinet
-            Bornes: Cabinets
-            Autre constructeur: Other manufacturer
-            Écrans: Screens
-            Écran LCD: LCD screen
-            Borne d'origine: Original cabinet
-            Borne déjà bricolée: Already modified cabinet
-            Retour de force: Force feedback
+            Identifier ma borne: Identify my cabinet
+            Affichage: Display
+            Retour de force (FFB): Force feedback (FFB)
+            Commandes: Controls
+            Branchement: Wiring
+            Son: Sound
             Logiciels: Software
-            Dépannage: Troubleshooting
 markdown_extensions:
   - admonition
   - pymdownx.details
@@ -74,28 +68,10 @@ markdown_extensions:
       permalink: true
 nav:
   - Accueil: index.md
-  - Trouver ma borne: wizard.md
-  - Démarrage:
-      - Installation: getting-started/installation.md
-      - Premiers pas: getting-started/first-steps.md
-  - Bornes:
-      - cabinets/index.md
-      - Sega: cabinets/sega.md
-      - Namco: cabinets/namco.md
-      - Raw Thrills: cabinets/raw-thrills.md
-      - Autre constructeur: cabinets/other.md
-  - Écrans:
-      - screens/index.md
-      - CRT 15 kHz: screens/crt-15khz.md
-      - CRT 24 kHz: screens/crt-24khz.md
-      - CRT 31 kHz: screens/crt-31khz.md
-      - Écran LCD: screens/lcd.md
-  - Conversion PC:
-      - Borne d'origine: conversion/original.md
-      - Borne déjà bricolée: conversion/modified.md
-      - Mega Adapters: conversion/mega-adapters.md
-      - Retour de force: conversion/force-feedback.md
+  - Identifier ma borne: cabinets.md
+  - Affichage: display.md
+  - Retour de force (FFB): force-feedback.md
+  - Commandes: controls.md
+  - Branchement: wiring.md
+  - Son: sound.md
   - Logiciels: software.md
-  - FAQ: faq.md
-  - Dépannage: troubleshooting.md
-  - Contact: contact.md
