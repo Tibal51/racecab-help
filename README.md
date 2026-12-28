@@ -1,6 +1,6 @@
-# Aide Racecab
+# FAQ Racecab
 
-FAQ Racecab, par rubriques thématiques (français et anglais), construit avec [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) et publié sur GitHub Pages.
+FAQ Racecab, par rubriques thématiques (français et anglais), construite avec [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) et publié sur GitHub Pages.
 
 ## Modifier le contenu
 
