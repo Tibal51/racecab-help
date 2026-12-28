@@ -23,14 +23,17 @@ Original screen and Mega Adapter by cabinet.
     | **M2** | Daytona USA |
     | **M2A** | Sega Rally Championship, Manx TT Superbike, Motor Raid |
     | **M2B.C** | Indy 500, Sega Touring Car, Over Rev |
-    | **M3** | Scud Race / Super GT, Daytona USA 2, Sega Rally 2, Le Mans 24, Dirt Devils, Emergency Call Ambulance, Harley-Davidson & L.A. Riders |
+    | **M3** | Scud Race / Super GT, Daytona USA 2, Sega Rally 2, Le Mans 24, Dirt Devils, Emergency Call Ambulance, Harley-Davidson & L.A. Riders, Star Wars Trilogy |
     | **F355** | F355 Challenge 1 and 2, NASCAR Arcade, 18 Wheeler |
-    | **JVS** | Initial D, OutRun 2, R-Tuned, Sega Race TV, Hummer, Star Wars Racer Arcade, Crazy Taxi… |
+    | **ID** | Initial D 1, 2 and 3 |
+    | **OR2** | OutRun 2 (series) |
+    | **CRAZY** | Crazy Taxi, Crazy Taxi High Roller, Jambo! Safari |
+    | **LINDBERGH** | Sega Race TV, Hummer, R-Tuned |
+    | **SSF** | Sega Strike Fighter |
+
+    The JVS versions (ID, OR2, CRAZY, LINDBERGH, SSF…) are named after the cabinets they are optimized for. For other JVS cabinets (Initial D 4 and later, Star Wars Racer Arcade…), ask Tibal.
 
     See [Wiring](wiring.md) and the [Mega Adapters thread on Arcade-Projects](https://www.arcade-projects.com/threads/mega-adapters-plug-and-play-pc-in-sega-racing-cabinets.27891/).
-
-??? question "I don't know my cabinet's model, how can I identify it?"
-    Check the marquee, the label at the back of the cabinet and the game board inside: its name is often printed on it. Also note the screen type and the wiring (JAMMA, JVS or manufacturer-specific). If in doubt, ask on [Gamoover's Racecabs & Simulators forum](https://www.gamoover.net/Forums/index.php?board=51.0) (French) with photos.
 
 ??? question "What steering rotation does the wheel have?"
     It depends on the cabinet's panel: Initial D panels (1 to 8) have a large 540° wheel, Model 3 panels (Type C) a small 270° wheel, and Model 2 panels (Types A and B) an even smaller wheel, at 270°.

@@ -13,7 +13,7 @@ Installer un PC dans la borne, Mega Adapters, bornes JVS.
     La version selon la borne est dans [Identifier ma borne](cabinets.md). Les commandes se font par message privé à Tibal sur le [sujet Arcade-Projects](https://www.arcade-projects.com/threads/mega-adapters-plug-and-play-pc-in-sega-racing-cabinets.27891/).
 
 ??? question "Comment brancher une borne JVS (Naomi, Chihiro, Lindbergh…) ?"
-    Le Mega Adapter existe en version **JVS**. Pour le retour de force, la servo board de ces bornes se pilote directement par liaison série (mode RS_SEGA de BackForceFeeder) avec un adaptateur USB vers RS232/RS422.
+    Le Mega Adapter existe en plusieurs versions JVS, chacune optimisée pour une borne (ID, OR2, CRAZY, LINDBERGH…), voir [Identifier ma borne](cabinets.md). Pour le retour de force, la servo board de ces bornes se pilote directement par liaison série (mode RS_SEGA de BackForceFeeder) avec un adaptateur USB vers RS232/RS422.
 
 ??? question "Quel PC choisir ?"
     Un processeur 4 cœurs minimum est conseillé pour que le retour de force reste réactif. La carte graphique dépend des jeux : les systèmes récents (RingEdge, Nu, ALLS) demandent plus qu'un Model 2 ou 3. Pour un CRT, une sortie VGA ou un adaptateur actif est nécessaire (voir [Affichage](display.md)).

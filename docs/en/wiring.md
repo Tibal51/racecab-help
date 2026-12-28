@@ -13,7 +13,7 @@ Fitting a PC in the cabinet, Mega Adapters, JVS cabinets.
     The version for each cabinet is in [Identify my cabinet](cabinets.md). Orders are by private message to Tibal on the [Arcade-Projects thread](https://www.arcade-projects.com/threads/mega-adapters-plug-and-play-pc-in-sega-racing-cabinets.27891/).
 
 ??? question "How do I connect a JVS cabinet (Naomi, Chihiro, Lindbergh…)?"
-    The Mega Adapter comes in a **JVS** version. For force feedback, these cabinets' servo board is driven directly over serial (BackForceFeeder's RS_SEGA mode) with a USB to RS232/RS422 adapter.
+    The Mega Adapter comes in several JVS versions, each optimized for one cabinet (ID, OR2, CRAZY, LINDBERGH…), see [Identify my cabinet](cabinets.md). For force feedback, these cabinets' servo board is driven directly over serial (BackForceFeeder's RS_SEGA mode) with a USB to RS232/RS422 adapter.
 
 ??? question "Which PC should I pick?"
     A CPU with at least 4 cores is recommended to keep force feedback responsive. The graphics card depends on the games: recent systems (RingEdge, Nu, ALLS) need more than Model 2 or 3. For a CRT, you need a VGA output or an active adapter (see [Display](display.md)).
